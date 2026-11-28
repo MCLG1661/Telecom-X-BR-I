@@ -9,6 +9,10 @@
 ![Data Science](https://img.shields.io/badge/Data%20Science-EDA-success)
 ![Alura](https://img.shields.io/badge/Oracle%20ONE-Alura-0A3871)
 
+## English overview
+
+An exploratory customer churn study using Python and a public telecom dataset. The notebook performs ETL and examines churn by contract type, tenure, and other customer attributes, using records with a known churn label for churn rates.
+
 ---
 
 ## 💼 Sobre o Projeto
