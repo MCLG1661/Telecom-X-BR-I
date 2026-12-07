@@ -2,12 +2,12 @@
 
 > **ETL, Análise Exploratória de Dados e Business Insights para investigar os fatores associados à evasão de clientes em uma empresa de telecomunicações.**
 
-![Python](https://img.shields.io/badge/Python-Data%20Science-blue?logo=python)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-orange)
-![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter)
-![Data Science](https://img.shields.io/badge/Data%20Science-EDA-success)
-![Alura](https://img.shields.io/badge/Oracle%20ONE-Alura-0A3871)
+![Python](docs/badges/badge-94b28d8ff65dbecfa070.svg)
+![Pandas](docs/badges/badge-4213cba2747883d4ce07.svg)
+![Matplotlib](docs/badges/badge-8d996d25882498700786.svg)
+![Jupyter](docs/badges/badge-8c2ad6411d45b44701a3.svg)
+![Data Science](docs/badges/badge-7644bb59d8087b413bc0.svg)
+![Alura](docs/badges/badge-e508b523e58a29e5bde6.svg)
 
 ## English Overview
 
